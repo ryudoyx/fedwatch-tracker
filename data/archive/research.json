@@ -2,7 +2,7 @@
   "macro": {
     "CPIAUCNS": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-04 19:41:00",
+      "fetched_at": "2026-12-05 12:44:00",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "CPI（未季调指数）",
       "observations": [
@@ -242,7 +242,7 @@
     },
     "CPIAUCSL": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-04 19:41:00",
+      "fetched_at": "2026-12-05 12:44:00",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "CPI（季调指数）",
       "observations": [
@@ -482,7 +482,7 @@
     },
     "PAYEMS": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-04 19:41:01",
+      "fetched_at": "2026-12-05 12:44:02",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "非农就业人数（季调，千人）",
       "observations": [
@@ -712,11 +712,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 159128.0
+          "value": 159071.0
         },
         {
           "date": "2026-10-01",
-          "value": 159293.0
+          "value": 159215.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 159209.0
         }
       ],
       "owner": "BLS",
@@ -726,7 +730,7 @@
     },
     "PCEPILFE": {
       "current_from": "2022-01-01",
-      "fetched_at": "2026-12-04 19:41:01",
+      "fetched_at": "2026-12-05 12:44:02",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "核心 PCE（季调指数）",
       "observations": [
@@ -970,7 +974,7 @@
     },
     "UNRATE": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-04 19:41:01",
+      "fetched_at": "2026-12-05 12:44:02",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "失业率（季调，%）",
       "observations": [
@@ -1201,6 +1205,10 @@
         {
           "date": "2026-10-01",
           "value": 4.1
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4.0
         }
       ],
       "owner": "BLS",
@@ -1251,11 +1259,25 @@
       "captured_at": "2026-11-26 13:28:35",
       "period": "2026-09-01",
       "series": "PCEPILFE"
+    },
+    {
+      "after": 159071.0,
+      "before": 159128.0,
+      "captured_at": "2026-12-05 12:44:02",
+      "period": "2026-09-01",
+      "series": "PAYEMS"
+    },
+    {
+      "after": 159215.0,
+      "before": 159293.0,
+      "captured_at": "2026-12-05 12:44:02",
+      "period": "2026-10-01",
+      "series": "PAYEMS"
     }
   ],
   "sep": [
     {
-      "fetched_at": "2026-12-04 19:41:02",
+      "fetched_at": "2026-12-05 12:44:02",
       "release_date": "2026-06-17",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm",
       "years": [
@@ -1402,7 +1424,7 @@
       ]
     },
     {
-      "fetched_at": "2026-12-04 19:41:01",
+      "fetched_at": "2026-12-05 12:44:02",
       "release_date": "2026-09-16",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
       "years": [
@@ -1561,28 +1583,28 @@
   "status": {
     "CPIAUCNS": {
       "error": null,
-      "updated_at": "2026-12-04 19:41:00"
+      "updated_at": "2026-12-05 12:44:00"
     },
     "CPIAUCSL": {
       "error": null,
-      "updated_at": "2026-12-04 19:41:00"
+      "updated_at": "2026-12-05 12:44:00"
     },
     "PAYEMS": {
       "error": null,
-      "updated_at": "2026-12-04 19:41:01"
+      "updated_at": "2026-12-05 12:44:02"
     },
     "PCEPILFE": {
       "error": null,
-      "updated_at": "2026-12-04 19:41:01"
+      "updated_at": "2026-12-05 12:44:02"
     },
     "UNRATE": {
       "error": null,
-      "updated_at": "2026-12-04 19:41:01"
+      "updated_at": "2026-12-05 12:44:02"
     },
     "sep": {
       "error": null,
       "latest_release": "20260916",
-      "updated_at": "2026-12-04 19:41:02"
+      "updated_at": "2026-12-05 12:44:02"
     }
   }
 }
