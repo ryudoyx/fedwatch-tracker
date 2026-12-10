@@ -2,7 +2,7 @@
   "macro": {
     "CPIAUCNS": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-09 15:58:05",
+      "fetched_at": "2026-12-10 19:34:29",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "CPI（未季调指数）",
       "observations": [
@@ -242,7 +242,7 @@
     },
     "CPIAUCSL": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-09 15:58:05",
+      "fetched_at": "2026-12-10 19:34:29",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "CPI（季调指数）",
       "observations": [
@@ -482,7 +482,7 @@
     },
     "PAYEMS": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-09 15:58:06",
+      "fetched_at": "2026-12-10 19:34:30",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "非农就业人数（季调，千人）",
       "observations": [
@@ -730,7 +730,7 @@
     },
     "PCEPILFE": {
       "current_from": "2022-01-01",
-      "fetched_at": "2026-12-09 15:58:06",
+      "fetched_at": "2026-12-10 19:34:29",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "核心 PCE（季调指数）",
       "observations": [
@@ -974,7 +974,7 @@
     },
     "UNRATE": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-09 15:58:06",
+      "fetched_at": "2026-12-10 19:34:30",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "失业率（季调，%）",
       "observations": [
@@ -1424,7 +1424,7 @@
       ]
     },
     {
-      "fetched_at": "2026-12-09 15:58:06",
+      "fetched_at": "2026-12-10 19:34:30",
       "release_date": "2026-09-16",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
       "years": [
@@ -1578,33 +1578,177 @@
           "year": "Longer run"
         }
       ]
+    },
+    {
+      "fetched_at": "2026-12-10 19:34:30",
+      "release_date": "2026-12-09",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "years": [
+        {
+          "dots": [
+            {
+              "count": 18,
+              "rate": 4.125
+            }
+          ],
+          "max": 4.125,
+          "median": 4.125,
+          "min": 4.125,
+          "participants": 18,
+          "year": "2026"
+        },
+        {
+          "dots": [
+            {
+              "count": 8,
+              "rate": 4.875
+            },
+            {
+              "count": 9,
+              "rate": 4.625
+            },
+            {
+              "count": 1,
+              "rate": 3.625
+            }
+          ],
+          "max": 4.875,
+          "median": 4.625,
+          "min": 3.625,
+          "participants": 18,
+          "year": "2027"
+        },
+        {
+          "dots": [
+            {
+              "count": 1,
+              "rate": 4.875
+            },
+            {
+              "count": 3,
+              "rate": 4.625
+            },
+            {
+              "count": 2,
+              "rate": 4.375
+            },
+            {
+              "count": 5,
+              "rate": 4.125
+            },
+            {
+              "count": 5,
+              "rate": 3.875
+            },
+            {
+              "count": 1,
+              "rate": 3.625
+            }
+          ],
+          "max": 4.875,
+          "median": 4.125,
+          "min": 3.625,
+          "participants": 17,
+          "year": "2028"
+        },
+        {
+          "dots": [
+            {
+              "count": 2,
+              "rate": 4.125
+            },
+            {
+              "count": 6,
+              "rate": 3.875
+            },
+            {
+              "count": 4,
+              "rate": 3.625
+            },
+            {
+              "count": 3,
+              "rate": 3.375
+            },
+            {
+              "count": 2,
+              "rate": 3.125
+            }
+          ],
+          "max": 4.125,
+          "median": 3.625,
+          "min": 3.125,
+          "participants": 17,
+          "year": "2029"
+        },
+        {
+          "dots": [
+            {
+              "count": 1,
+              "rate": 4.0
+            },
+            {
+              "count": 2,
+              "rate": 3.875
+            },
+            {
+              "count": 3,
+              "rate": 3.625
+            },
+            {
+              "count": 3,
+              "rate": 3.5
+            },
+            {
+              "count": 3,
+              "rate": 3.375
+            },
+            {
+              "count": 2,
+              "rate": 3.25
+            },
+            {
+              "count": 1,
+              "rate": 3.125
+            },
+            {
+              "count": 3,
+              "rate": 3.0
+            }
+          ],
+          "max": 4.0,
+          "median": 3.4375,
+          "min": 3.0,
+          "participants": 18,
+          "year": "Longer run"
+        }
+      ]
     }
   ],
   "status": {
     "CPIAUCNS": {
       "error": null,
-      "updated_at": "2026-12-09 15:58:05"
+      "updated_at": "2026-12-10 19:34:29"
     },
     "CPIAUCSL": {
       "error": null,
-      "updated_at": "2026-12-09 15:58:05"
+      "updated_at": "2026-12-10 19:34:29"
     },
     "PAYEMS": {
       "error": null,
-      "updated_at": "2026-12-09 15:58:06"
+      "updated_at": "2026-12-10 19:34:30"
     },
     "PCEPILFE": {
       "error": null,
-      "updated_at": "2026-12-09 15:58:06"
+      "updated_at": "2026-12-10 19:34:29"
     },
     "UNRATE": {
       "error": null,
-      "updated_at": "2026-12-09 15:58:06"
+      "updated_at": "2026-12-10 19:34:30"
     },
     "sep": {
       "error": null,
-      "latest_release": "20260916",
-      "updated_at": "2026-12-09 15:58:07"
+      "latest_release": "20261209",
+      "updated_at": "2026-12-10 19:34:30"
     }
   }
 }
