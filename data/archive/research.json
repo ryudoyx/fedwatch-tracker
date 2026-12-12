@@ -2,7 +2,7 @@
   "macro": {
     "CPIAUCNS": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-11 20:20:15",
+      "fetched_at": "2026-12-12 20:28:49",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "CPI（未季调指数）",
       "observations": [
@@ -246,7 +246,7 @@
     },
     "CPIAUCSL": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-11 20:20:15",
+      "fetched_at": "2026-12-12 20:28:49",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "CPI（季调指数）",
       "observations": [
@@ -490,7 +490,7 @@
     },
     "PAYEMS": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-11 20:20:16",
+      "fetched_at": "2026-12-12 20:28:50",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "非农就业人数（季调，千人）",
       "observations": [
@@ -738,7 +738,7 @@
     },
     "PCEPILFE": {
       "current_from": "2022-01-01",
-      "fetched_at": "2026-12-11 20:20:15",
+      "fetched_at": "2026-12-12 20:28:50",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "核心 PCE（季调指数）",
       "observations": [
@@ -982,7 +982,7 @@
     },
     "UNRATE": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-11 20:20:16",
+      "fetched_at": "2026-12-12 20:28:51",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "失业率（季调，%）",
       "observations": [
@@ -1432,7 +1432,7 @@
       ]
     },
     {
-      "fetched_at": "2026-12-11 20:20:16",
+      "fetched_at": "2026-12-12 20:28:51",
       "release_date": "2026-09-16",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
       "years": [
@@ -1588,7 +1588,7 @@
       ]
     },
     {
-      "fetched_at": "2026-12-11 20:20:16",
+      "fetched_at": "2026-12-12 20:28:51",
       "release_date": "2026-12-09",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
       "years": [
@@ -1735,28 +1735,28 @@
   "status": {
     "CPIAUCNS": {
       "error": null,
-      "updated_at": "2026-12-11 20:20:15"
+      "updated_at": "2026-12-12 20:28:49"
     },
     "CPIAUCSL": {
       "error": null,
-      "updated_at": "2026-12-11 20:20:15"
+      "updated_at": "2026-12-12 20:28:49"
     },
     "PAYEMS": {
       "error": null,
-      "updated_at": "2026-12-11 20:20:16"
+      "updated_at": "2026-12-12 20:28:50"
     },
     "PCEPILFE": {
       "error": null,
-      "updated_at": "2026-12-11 20:20:15"
+      "updated_at": "2026-12-12 20:28:50"
     },
     "UNRATE": {
       "error": null,
-      "updated_at": "2026-12-11 20:20:16"
+      "updated_at": "2026-12-12 20:28:51"
     },
     "sep": {
       "error": null,
       "latest_release": "20261209",
-      "updated_at": "2026-12-11 20:20:16"
+      "updated_at": "2026-12-12 20:28:51"
     }
   }
 }
