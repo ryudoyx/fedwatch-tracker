@@ -2,7 +2,7 @@
   "macro": {
     "CPIAUCNS": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-23 11:40:04",
+      "fetched_at": "2026-12-24 11:42:54",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "CPI（未季调指数）",
       "observations": [
@@ -246,7 +246,7 @@
     },
     "CPIAUCSL": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-23 11:40:04",
+      "fetched_at": "2026-12-24 11:42:54",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "CPI（季调指数）",
       "observations": [
@@ -490,7 +490,7 @@
     },
     "PAYEMS": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-23 11:40:05",
+      "fetched_at": "2026-12-24 11:42:55",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "非农就业人数（季调，千人）",
       "observations": [
@@ -738,7 +738,7 @@
     },
     "PCEPILFE": {
       "current_from": "2022-01-01",
-      "fetched_at": "2026-12-23 11:40:05",
+      "fetched_at": "2026-12-24 11:42:55",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "核心 PCE（季调指数）",
       "observations": [
@@ -960,19 +960,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 130.148
+          "value": 130.153
         },
         {
           "date": "2026-08-01",
-          "value": 130.505
+          "value": 130.516
         },
         {
           "date": "2026-09-01",
-          "value": 130.929
+          "value": 130.977
         },
         {
           "date": "2026-10-01",
-          "value": 131.312
+          "value": 131.387
+        },
+        {
+          "date": "2026-11-01",
+          "value": 131.71
         }
       ],
       "owner": "BEA",
@@ -982,7 +986,7 @@
     },
     "UNRATE": {
       "current_from": "2024-01-01",
-      "fetched_at": "2026-12-23 11:40:05",
+      "fetched_at": "2026-12-24 11:42:55",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "失业率（季调，%）",
       "observations": [
@@ -1281,6 +1285,34 @@
       "captured_at": "2026-12-05 12:44:02",
       "period": "2026-10-01",
       "series": "PAYEMS"
+    },
+    {
+      "after": 130.153,
+      "before": 130.148,
+      "captured_at": "2026-12-24 11:42:55",
+      "period": "2026-07-01",
+      "series": "PCEPILFE"
+    },
+    {
+      "after": 130.516,
+      "before": 130.505,
+      "captured_at": "2026-12-24 11:42:55",
+      "period": "2026-08-01",
+      "series": "PCEPILFE"
+    },
+    {
+      "after": 130.977,
+      "before": 130.929,
+      "captured_at": "2026-12-24 11:42:55",
+      "period": "2026-09-01",
+      "series": "PCEPILFE"
+    },
+    {
+      "after": 131.387,
+      "before": 131.312,
+      "captured_at": "2026-12-24 11:42:55",
+      "period": "2026-10-01",
+      "series": "PCEPILFE"
     }
   ],
   "sep": [
@@ -1432,7 +1464,7 @@
       ]
     },
     {
-      "fetched_at": "2026-12-23 11:40:06",
+      "fetched_at": "2026-12-24 11:42:55",
       "release_date": "2026-09-16",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
       "years": [
@@ -1588,7 +1620,7 @@
       ]
     },
     {
-      "fetched_at": "2026-12-23 11:40:06",
+      "fetched_at": "2026-12-24 11:42:55",
       "release_date": "2026-12-09",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
       "years": [
@@ -1735,28 +1767,28 @@
   "status": {
     "CPIAUCNS": {
       "error": null,
-      "updated_at": "2026-12-23 11:40:04"
+      "updated_at": "2026-12-24 11:42:54"
     },
     "CPIAUCSL": {
       "error": null,
-      "updated_at": "2026-12-23 11:40:04"
+      "updated_at": "2026-12-24 11:42:54"
     },
     "PAYEMS": {
       "error": null,
-      "updated_at": "2026-12-23 11:40:05"
+      "updated_at": "2026-12-24 11:42:55"
     },
     "PCEPILFE": {
       "error": null,
-      "updated_at": "2026-12-23 11:40:05"
+      "updated_at": "2026-12-24 11:42:55"
     },
     "UNRATE": {
       "error": null,
-      "updated_at": "2026-12-23 11:40:05"
+      "updated_at": "2026-12-24 11:42:55"
     },
     "sep": {
       "error": null,
       "latest_release": "20261209",
-      "updated_at": "2026-12-23 11:40:06"
+      "updated_at": "2026-12-24 11:42:55"
     }
   }
 }
