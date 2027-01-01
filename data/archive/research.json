@@ -1,8 +1,8 @@
 {
   "macro": {
     "CPIAUCNS": {
-      "current_from": "2024-01-01",
-      "fetched_at": "2026-12-31 11:54:17",
+      "current_from": "2025-01-01",
+      "fetched_at": "2027-01-01 12:02:57",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "CPI（未季调指数）",
       "observations": [
@@ -242,11 +242,11 @@
       "owner": "BLS",
       "provider": "BLS API",
       "series": "CPIAUCNS",
-      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2024&endyear=2026"
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2025&endyear=2027"
     },
     "CPIAUCSL": {
-      "current_from": "2024-01-01",
-      "fetched_at": "2026-12-31 11:54:17",
+      "current_from": "2025-01-01",
+      "fetched_at": "2027-01-01 12:02:57",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "CPI（季调指数）",
       "observations": [
@@ -486,11 +486,11 @@
       "owner": "BLS",
       "provider": "BLS API",
       "series": "CPIAUCSL",
-      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SA0?startyear=2024&endyear=2026"
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SA0?startyear=2025&endyear=2027"
     },
     "PAYEMS": {
-      "current_from": "2024-01-01",
-      "fetched_at": "2026-12-31 11:54:18",
+      "current_from": "2025-01-01",
+      "fetched_at": "2027-01-01 12:02:57",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "非农就业人数（季调，千人）",
       "observations": [
@@ -734,11 +734,11 @@
       "owner": "BLS",
       "provider": "BLS API",
       "series": "PAYEMS",
-      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0000000001?startyear=2024&endyear=2026"
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0000000001?startyear=2025&endyear=2027"
     },
     "PCEPILFE": {
-      "current_from": "2022-01-01",
-      "fetched_at": "2026-12-31 11:54:18",
+      "current_from": "2023-01-01",
+      "fetched_at": "2027-01-01 12:02:57",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "核心 PCE（季调指数）",
       "observations": [
@@ -985,8 +985,8 @@
       "url": "https://apps.bea.gov/national/Release/XLS/Survey/Section2All_xls.xlsx"
     },
     "UNRATE": {
-      "current_from": "2024-01-01",
-      "fetched_at": "2026-12-31 11:54:18",
+      "current_from": "2025-01-01",
+      "fetched_at": "2027-01-01 12:02:57",
       "first_captured_at": "2026-10-15 11:12:28",
       "label": "失业率（季调，%）",
       "observations": [
@@ -1226,7 +1226,7 @@
       "owner": "BLS",
       "provider": "BLS API",
       "series": "UNRATE",
-      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000?startyear=2024&endyear=2026"
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000?startyear=2025&endyear=2027"
     }
   },
   "revisions": [
@@ -1464,7 +1464,7 @@
       ]
     },
     {
-      "fetched_at": "2026-12-31 11:54:19",
+      "fetched_at": "2027-01-01 12:02:57",
       "release_date": "2026-09-16",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
       "years": [
@@ -1620,7 +1620,7 @@
       ]
     },
     {
-      "fetched_at": "2026-12-31 11:54:19",
+      "fetched_at": "2027-01-01 12:02:57",
       "release_date": "2026-12-09",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
       "years": [
@@ -1767,28 +1767,28 @@
   "status": {
     "CPIAUCNS": {
       "error": null,
-      "updated_at": "2026-12-31 11:54:17"
+      "updated_at": "2027-01-01 12:02:57"
     },
     "CPIAUCSL": {
       "error": null,
-      "updated_at": "2026-12-31 11:54:17"
+      "updated_at": "2027-01-01 12:02:57"
     },
     "PAYEMS": {
       "error": null,
-      "updated_at": "2026-12-31 11:54:18"
+      "updated_at": "2027-01-01 12:02:57"
     },
     "PCEPILFE": {
       "error": null,
-      "updated_at": "2026-12-31 11:54:18"
+      "updated_at": "2027-01-01 12:02:57"
     },
     "UNRATE": {
       "error": null,
-      "updated_at": "2026-12-31 11:54:18"
+      "updated_at": "2027-01-01 12:02:57"
     },
     "sep": {
       "error": null,
       "latest_release": "20261209",
-      "updated_at": "2026-12-31 11:54:19"
+      "updated_at": "2027-01-01 12:02:57"
     }
   }
 }
